@@ -1,6 +1,6 @@
 import os
 
-EXCUSE = "It worked on my machine until production chose Java 17, a UTC+13 clock, and the one env var nobody had ever documented."
+EXCUSE = "It worked on my machine until Friday's deploy met Java 17, a clock five hours ahead, and an env var with no documentation."
 
 
 def main():
